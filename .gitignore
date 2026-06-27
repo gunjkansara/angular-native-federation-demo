@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Angular
+.angular/
+dist/
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+
+# Environment
+.env
+
+# OS
+Thumbs.db
+.DS_Store
